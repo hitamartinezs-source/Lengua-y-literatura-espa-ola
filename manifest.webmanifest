@@ -1,7 +1,7 @@
 {
-  "name": "Literatura Española",
-  "short_name": "Literatura",
-  "description": "Un viaje por la literatura española, sus épocas, autores y obras.",
+  "name": "Lengua y Literatura Española",
+  "short_name": "Lengua y Lit.",
+  "description": "Un espacio para descubrir la lengua y la literatura españolas: historia, lingüística, épocas, autores y obras.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
