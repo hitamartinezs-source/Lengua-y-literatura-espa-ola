@@ -1,6 +1,6 @@
-# Literatura Española
+# Lengua y Literatura Española
 
-Proyecto de una plataforma abierta e internacional para descubrir la literatura española: su historia, épocas, movimientos, autores y obras.
+Proyecto de una plataforma abierta e internacional para descubrir la lengua y la literatura españolas: historia, lingüística, épocas, movimientos, autores y obras.
 
 ## Objetivo
 Crear un espacio accesible para lectores, estudiantes, docentes e investigadores de cualquier edad, país o nivel de conocimiento.
