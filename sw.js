@@ -1,4 +1,4 @@
-const CACHE = "literatura-espanola-v1";
+const CACHE = "lengua-literatura-espanola-v2";
 const ASSETS = ["./", "./index.html", "./styles.css", "./script.js", "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
